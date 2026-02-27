@@ -1,0 +1,62 @@
+{
+  "$schema": "https://mintlify.com/schema.json",
+  "name": "Omni.fun — Omnichain Infrastructure",
+  "logo": {
+    "dark": "/logo/omni-dark.svg",
+    "light": "/logo/omni-light.svg"
+  },
+  "favicon": "/favicon.svg",
+  "colors": {
+    "primary": "#8b5cf6",
+    "light": "#a78bfa",
+    "dark": "#7c3aed",
+    "anchors": {
+      "from": "#8b5cf6",
+      "to": "#ec4899"
+    }
+  },
+  "topbarLinks": [
+    {
+      "name": "Launch App",
+      "url": "https://omni.fun"
+    }
+  ],
+  "topbarCtaButton": {
+    "name": "Agent API",
+    "url": "https://api.omni.fun"
+  },
+  "tabs": [
+    {
+      "name": "LayerZero Integration",
+      "url": "layerzero"
+    }
+  ],
+  "navigation": [
+    {
+      "group": "Overview",
+      "pages": [
+        "layerzero/introduction",
+        "layerzero/architecture"
+      ]
+    },
+    {
+      "group": "On-Chain Evidence",
+      "pages": [
+        "layerzero/contracts",
+        "layerzero/live-evidence",
+        "layerzero/cross-chain-launches"
+      ]
+    },
+    {
+      "group": "Integrations",
+      "pages": [
+        "layerzero/ai-agents",
+        "layerzero/roadmap"
+      ]
+    }
+  ],
+  "footerSocials": {
+    "x": "https://x.com/omnifun",
+    "github": "https://github.com/omnifun"
+  }
+}

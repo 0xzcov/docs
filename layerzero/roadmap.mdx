@@ -1,0 +1,108 @@
+---
+title: "Roadmap & Partnership"
+description: "What's next for Omni.fun — and how LayerZero partnership accelerates everything"
+---
+
+# Roadmap
+
+Omni.fun's core protocol is live on mainnet with 23 verified E2E flows across 8 chains. Here's what's coming next — and where a deeper LayerZero partnership accelerates the roadmap.
+
+## Near-Term (Q1–Q2 2026)
+
+### Frontend Launch
+The contract layer and API are production-ready and fully tested on mainnet. The frontend is in final integration — connecting the React UI to the verified contract flows. Target: public launch with full cross-chain trading UI.
+
+### OFTFactory Auto-Deploy
+Currently, OFT deployment is a separate step after token launch. The next iteration integrates OFTFactory into the launch flow itself — a user launches a token, and OFTs deploy across 6 chains automatically in the same session. Every launch = 6 LZ messages.
+
+### Additional Agent Frameworks
+Beyond ElizaOS, integration with Virtuals ACP protocol and custom SDK for agent developers. Each new framework brings more autonomous cross-chain traders generating LZ message volume.
+
+### Graduation Flow Polish
+Live graduation has been verified on testnet. Mainnet graduation will route post-grad trading through Uniswap V3, with cross-chain sells auto-detecting graduation status and routing accordingly.
+
+## Mid-Term (Q3–Q4 2026)
+
+### New Chain Support
+Expansion to additional LZ-supported chains. Each new chain requires:
+- AcrossBuyAdapter + AcrossSellAdapter + NativeBuyAdapter deployment
+- CrossChainBuyer + CrossChainSeller peer configuration
+- OFTFactoryRemote deployment
+- Frontend chain configuration
+
+The infrastructure is modular — adding a new chain is a deployment operation, not a protocol change.
+
+### Enhanced Agent Autonomy
+Agents that autonomously manage portfolios across chains, rebalance positions, and react to market events. More autonomous activity = more cross-chain trades = more LZ messages.
+
+### Token Discovery & Analytics
+Advanced analytics dashboard with cross-chain volume tracking, LZ message metrics, and per-chain activity visualization. Useful for both users and the LayerZero team to monitor protocol health.
+
+---
+
+## Where LayerZero Partnership Accelerates
+
+| Area | Without Partnership | With Partnership |
+|------|-------------------|-----------------|
+| New chain deployment | Manual process per chain | Early access to new LZ-supported chains, coordinated deployment |
+| Cross-chain latency | Default DVN/executor config | Optimized config for memecoin trading latency requirements |
+| Debugging | Public LayerZeroScan only | Direct engineering support for edge cases |
+| Visibility | Organic discovery | Featured in LZ ecosystem page, case study, co-marketing |
+| Agent volume | Organic agent adoption | Joint promotion to agent framework communities |
+
+---
+
+## The Opportunity
+
+Omni.fun is a **native LZ application** — not a wrapper, not a bridge UI, but a protocol where LayerZero is the foundational messaging layer for:
+
+- Every cross-chain buy (CC Buy path)
+- Every cross-chain sell
+- Every cross-chain token launch
+- Every OFT deployment (6 messages per token)
+- Every OFT token bridge
+- Every AI agent cross-chain trade
+
+As the platform scales, LayerZero message volume scales linearly with user activity. This is not a one-time integration — it's an ongoing, growing source of LZ utilization.
+
+### Current Integration Depth
+
+| LZ Feature | Usage |
+|------------|-------|
+| OApp `_lzReceive()` | 3 contracts (CCBuyerV3, CrossChainSellerV3, CrossChainLauncher) |
+| OApp `lzCompose()` | 1 contract (AcrossSellHandler) |
+| OFT standard | OFTAdapter + OmniOFT across 7 EVM chains |
+| OFT on Solana | Native SPL mint via LZ OFT Program |
+| LZ Endpoint (Solana) | 4 programs (CC Buyer, CC Seller, OFT, Token Launcher) |
+| OFTFactory | Single-tx 6-chain deployment via LZ messages |
+| ULN configuration | Custom confirmations (10) across all routes |
+| Enforced options | 65K gas, msgType 1 on all OFT pairs |
+| Cross-VM | Solana ↔ Base via LZ (buy, sell, launch, bridge) |
+
+### Key Numbers
+
+| Metric | Value |
+|--------|-------|
+| LZ messages per cross-chain buy | 2 (inbound + OFT bridge-back) |
+| LZ messages per cross-chain sell | 1 (inbound) + Across return |
+| LZ messages per cross-chain launch | 1 |
+| LZ messages per OFT deployment | 6 (one per remote chain) |
+| LZ messages per token bridge | 1 |
+| Total contracts using LZ | 15+ across 8 chains |
+| Solana programs using LZ | 4 |
+
+---
+
+## What We're Looking For
+
+- **Ecosystem grant / builder support** — Live mainnet product with verified E2E flows, not a hackathon project
+- **Featured in LZ ecosystem** — Case study showcasing cross-VM Solana ↔ Base integration
+- **Technical support channel** — Direct LZ engineering access for edge cases and optimization
+- **Co-marketing for launch** — "First omnichain memecoin launchpad powered by LayerZero"
+- **Early access to LZ improvements** — Faster finality, lower fees, new chain support
+
+---
+
+<Info>
+**Everything in this documentation is verifiable on-chain.** Every contract address links to a block explorer. Every transaction hash is clickable. Cross-chain LZ messages can be tracked on [LayerZeroScan](https://layerzeroscan.com). We encourage you to verify independently.
+</Info>
